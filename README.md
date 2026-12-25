@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=28&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Web+Designer;Bus+Booking+Platform+Developer;Open+Source+Enthusiast" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=28&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Web+Designer;CareerPilot+AI+Builder;Open+Source+Enthusiast" />
 
 <br><br>
 
@@ -16,19 +16,22 @@
 
 ## 🚀 About Me
 
-- 🔭 Currently working on **PANI TRAVELS**
+- 🔭 Currently working on **CareerPilot AI**
 - 🌱 Learning **React, Node.js, Cloud Technologies & AI**
 - 💻 Passionate about Full Stack Development
-- 🚍 Building Modern Bus Booking Solutions
-- 🎯 Goal: Become a Professional Software Engineer
+- 🎯 Building AI-powered tools for students
+- 🎓 Goal: Become a Professional Software Engineer
 - 📚 Love Learning, Building and Sharing Knowledge
 
 ---
 
 ## 🛠️ Tech Stack
 
+**Programming:** Python (with Data Structures & Algorithms)  
+**Web development:** HTML, CSS, JavaScript
+
 <p align="center">
-<img src="https://skillicons.dev/icons?i=c,java,python,html,css,js,react,nodejs,mysql,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,vscode" />
 </p>
 
 ---
@@ -69,20 +72,27 @@
 
 ---
 
-## 🚍 Featured Project
+## 🛒 Featured Project
 
-### PANI TRAVELS
+### [ElectroMart](https://github.com/fani103/ElectroMart)
 
-A modern online bus booking platform featuring:
+<p>
+  <a href="https://electromart-rdma.onrender.com"><img src="https://img.shields.io/badge/Live_Demo-electromart--rdma.onrender.com-A85A05?style=for-the-badge" alt="Live demo" /></a>
+  <a href="https://github.com/fani103/ElectroMart"><img src="https://img.shields.io/badge/GitHub-fani103%2FElectroMart-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repository" /></a>
+</p>
 
-- 🎫 Online Ticket Booking
-- 📱 Responsive Mobile UI
-- 🔐 OTP Authentication
-- 💳 Payment Gateway Integration
-- 🎁 Coupon & Offer System
-- 🚌 Live Bus Tracking
-- 👨‍💼 Admin Dashboard
-- 📊 Booking Management System
+A full-stack online electronics store with:
+
+- 🛍️ Product catalogue with search, filters and sorting
+- 🛒 Guest cart and secure checkout
+- 💳 Razorpay (test mode) payments and Cash on Delivery
+- 📦 Atomic stock handling, so items are never oversold
+- 🧾 PDF order summaries and email updates
+- ⭐ Verified-purchase reviews
+- 🛠️ Admin dashboard with live analytics
+- 🤖 Gemini-powered shopping assistant
+
+**Built with:** Node.js, Express, Supabase (PostgreSQL), Razorpay, Brevo, PDFKit, Render
 
 ---
 
@@ -93,25 +103,10 @@ A modern online bus booking platform featuring:
 - 🏆 Deloitte Technology Job Simulation
 - 🏆 Microsoft Learn Certifications
 - 🏆 AICTE Virtual Internships
-- 🏆 Built Complete Bus Booking Platform
+- 🏆 Built and deployed ElectroMart, a complete full-stack e-commerce store
 - 🏆 Developed Multiple Frontend Projects
 - 🏆 Active Open Source Learner
 - 🏆 Consistent GitHub Contributor
-
----
-
-## 🌟 Current Learning Path
-
-```text
-HTML & CSS      ██████████ 100%
-JavaScript      ████████░░ 80%
-React           ██████░░░░ 60%
-Node.js         █████░░░░░ 50%
-Java            ███████░░░ 70%
-Python          ███████░░░ 70%
-Cloud           ███░░░░░░░ 30%
-AI              ████░░░░░░ 40%
-```
 
 ---
 
